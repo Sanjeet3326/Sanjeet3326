@@ -1,6 +1,6 @@
 ![Sanjeet Kumar — Cybersecurity student focused on AI agent security, web security and Python](./banner.svg)
 
-[Visit my portfolio](https://portfolio-woad-delta-36.vercel.app) &nbsp; · &nbsp; [Browse my projects](https://github.com/Sanjeet3326?tab=repositories)
+[Visit my portfolio](https://portfolio-woad-delta-36.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/sanjeet-kumar) &nbsp; · &nbsp; [Email me](mailto:sanjeet10098@gmail.com) &nbsp; · &nbsp; [Browse my projects](https://github.com/Sanjeet3326?tab=repositories)
 
 I build tools that help developers understand what their software can access. My current focus is the gap between what a developer asks an AI agent to do and what its configuration actually allows.
 
