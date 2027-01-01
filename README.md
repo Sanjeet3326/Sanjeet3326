@@ -1,6 +1,11 @@
-![Sanjeet Kumar — Cybersecurity student focused on AI agent security, web security and Python](./banner.svg)
+[![Sanjeet Kumar, cybersecurity student. Glint, an offline security scanner for AI agents. Also featuring Pulse and Kestrel.](./prism.png)](https://github.com/Sanjeet3326/Glint)
 
-[Visit my portfolio](https://portfolio-woad-delta-36.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/sanjeet-kumar) &nbsp; · &nbsp; [Email me](mailto:sanjeet10098@gmail.com) &nbsp; · &nbsp; [Browse my projects](https://github.com/Sanjeet3326?tab=repositories)
+**[Glint ↗](https://github.com/Sanjeet3326/Glint)** &nbsp; · &nbsp; **[Pulse ↗](https://github.com/Sanjeet3326/pulse-live-chat)** &nbsp; · &nbsp; **[Kestrel ↗](https://github.com/Sanjeet3326/kestrel)**
+
+[Portfolio](https://portfolio-woad-delta-36.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/sanjeet-kumar) &nbsp; · &nbsp; [Email me](mailto:sanjeet10098@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/Sanjeet3326?tab=repositories)
+
+<details>
+<summary>Project details, demos and tools</summary>
 
 I build tools that help developers understand what their software can access. My current focus is the gap between what a developer asks an AI agent to do and what its configuration actually allows.
 
@@ -20,3 +25,5 @@ Can a coding agent run a shell command without asking? Could a project file redi
 | [Portfolio](https://github.com/Sanjeet3326/portfolio) | An interactive collection of security projects and certifications. | Next.js, Tailwind CSS |
 
 <img alt="Python, Flask, JavaScript, TypeScript, Node.js, Next.js and Git" src="https://skillicons.dev/icons?i=python,flask,js,ts,nodejs,nextjs,git&amp;theme=dark" height="36" />
+
+</details>
